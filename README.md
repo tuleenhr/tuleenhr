@@ -9,8 +9,6 @@
   <a href="https://github.com/tuleenhr/sidekick"><img src="sidekick.png" width="49%" alt="Sidekick, a personal project. An AI chief of staff: every morning it turns my inbox, calendar and deadlines into one paragraph and up to three priorities. Next.js, Supabase, Groq. View code."></a>
 </p>
 
-**Try KBT on your phone:** [fit.kbtcloset.com/hajruss](https://fit.kbtcloset.com/hajruss)
-
 <img src="more-heading.png" width="100%" alt="More things I've built: smaller and team projects">
 
 <p>
